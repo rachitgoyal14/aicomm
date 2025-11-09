@@ -5,10 +5,8 @@ import { getStagedDiff } from "./diff.js";
 import { generateCommitMessage } from "./llm.js";
 import { runGitCommit } from "./commit.js";
 
-/**
- * Optional: You can replace this with "inquirer" later,
- * but for now a simple CLI `readline` confirm works.
- */
+
+
 import readline from "readline";
 
 function ask(question) {
